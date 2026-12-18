@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ariel Raka Anasara Dwi Putra — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div><div id="glow" aria-hidden="true"></div>
+<nav>
+  <a class="logo" href="#hero">Ariel<span>.</span></a>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#internship">Internship</a><a href="#competition">Competition</a><a href="#project">Project</a><a href="#work">Work</a><a href="#contact">Contact</a>
+  </div>
+  <button id="theme" aria-label="Toggle light and dark theme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+</nav>
+
+<header id="hero" style="padding:0 clamp(20px,6vw,80px)">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="eyebrow">Agronomy · Gadjah Mada University</div>
+    <h1 id="name" aria-label="Ariel Raka">Ariel Raka</h1>
+    <p class="sub">Growing ideas from seed to harvest: plant genetics, seed technology and sustainable agricultural innovation, captured through a lens.</p>
+    <a class="btn p" href="#work">See my work ↓</a> <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <div class="scroll"></div>
+</header>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="about">
+  <div class="about">
+    <div class="avatar rv" style="background:url('foto almett.jpg') center/cover" role="img" aria-label="Portrait of Ariel"></div>
+    <div>
+      <div class="eyebrow rv">About me</div>
+      <h2 class="rv">Hello, I’m <em>Ariel.</em></h2>
+      <p class="rv">My full name is Ariel Raka Anasara Dwi Putra. I am an Agronomy student at Gadjah Mada University with a strong interest in plant genetics, seed technology, and sustainable agricultural innovation. I’m also into photography and digital editing as supporting skills in the modern era.</p>
+      <div class="stats rv"><div><b data-n="4">0</b><span>Competitions</span></div><div><b data-n="2" id="projCount">0</b><span>Academic projects</span></div><div><b data-n="6">0</b><span>Months internship</span></div><div><b data-n="3">0</b><span>Photo &amp; video series</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow rv">Skills</div><h2 class="rv">Tools I <em>work with</em></h2>
+  <div class="ft sf rv" role="group" aria-label="Filter skills"><button aria-selected="true" data-f="all">All</button><button aria-selected="false" data-f="video">Video</button><button aria-selected="false" data-f="photo">Photo</button><button aria-selected="false" data-f="design">Design</button><button aria-selected="false" data-f="code">Data &amp; code</button></div>
+  <div class="skg" id="skGrid"></div>
+</section>
+
+<section id="education">
+  <div class="eyebrow rv">Education</div><h2 class="rv">Where I <em>learned</em></h2>
+  <div class="tl">
+    <article class="rv"><small>2020</small><h3>Senior High School 1 Jatiluhur</h3><p>Mathematics and Natural Sciences</p></article>
+    <article class="rv"><small>2023</small><h3>Gadjah Mada University</h3><p>Agronomy</p></article>
+  </div>
+</section>
+
+<section id="internship">
+  <div class="eyebrow rv">Internship experience</div>
+  <div class="intern rv tilt">
+    <div><span class="tag">Jan 2026 – Jun 2026</span><h3>PT. East West Seed Indonesia</h3><p style="color:var(--mut);margin:12px 0 0">Genetic Resource · Research &amp; Development</p></div>
+    <div class="big" aria-hidden="true">R&amp;D</div>
+  </div>
+</section>
+
+<section id="competition">
+  <div class="eyebrow rv">Competition experience</div><h2 class="rv">Ideas that <em>competed</em></h2>
+  <div class="acc rv" id="acc"></div>
+</section>
+
+<section id="project">
+  <div class="eyebrow rv">Academic projects</div><h2 class="rv">Research <em>projects</em></h2>
+  <div id="pjList"></div>
+</section>
+
+<section id="work">
+  <div class="eyebrow rv">My work</div><h2 class="rv">Through the <em>lens</em></h2>
+  <div class="tabs rv" role="tablist" aria-label="Work categories">
+    <button role="tab" aria-selected="true" data-f="all">All</button><button role="tab" aria-selected="false" data-f="t1">Object</button><button role="tab" aria-selected="false" data-f="t2">Macro</button><button role="tab" aria-selected="false" data-f="t3">Video</button>
+  </div>
+  <div class="grid rv">
+    <!-- Replace each gradient with your photo: add style="background-image:url(...)" to the tile and drop the ::before -->
+   <div class="tile t1 tilt" data-c="t1">
+  <img src="object.jpg" alt="Object photography">
+  <span>Object Photography</span>
+</div>
+   <div class="tile t2 tilt" data-c="t2">
+  <img src="macro.jpg" alt="Macro photography">
+  <span>Macro Photography</span>
+</div>
+<div class="tile t3 tilt" data-c="t3" id="vidTile" role="button" tabindex="0" aria-label="Play videography project">
+  <img src="thumbnail.png" alt="Videography project thumbnail">
+  <span>Videography Project</span>
+</div>
+</section>
+
+<section id="contact">
+  <div class="eyebrow rv">Contact</div><h2 class="rv">Let’s <em>grow</em> something</h2>
+  <div class="contact">
+    <a class="row rv" href="https://instagram.com/arielrkaans_" target="_blank" rel="noopener"><b>Instagram</b><small>@arielrkaans_</small></a>
+    <button class="row rv" data-copy="+6287780787270"><b>Phone</b><small>+62 877 8078 7270 · tap to copy</small></button>
+    <!-- Put your real LinkedIn and CV links in href -->
+    <a class="row rv" href="https://www.linkedin.com/in/ariel-raka-anasara-5ba9872b8/" target="_blank" rel="noopener"><b>LinkedIn</b><small>Ariel Raka Anasara</small></a>
+    <button class="row rv" id="cvBtn" aria-haspopup="dialog"><b>CV</b><small>Tap to view my CV</small></button>
+  </div>
+</section>
+<footer>Thank you — that’s my portfolio so far.</footer>
+<div class="cvm" id="cvm" role="dialog" aria-modal="true" aria-label="Curriculum vitae">
+  <div class="cvm-bg"></div>
+  <div class="cvm-pages">
+    <figure class="cvm-box"><img src="cv1.jpg" alt="CV page 1"></figure>
+    <figure class="cvm-box"><img src="cv2.jpg" alt="CV page 2"></figure>
+  </div>
+  <div class="cvm-dl"><a href="cv1.jpg" download>Page 1 ↓</a><a href="cv2.jpg" download>Page 2 ↓</a></div>
+  <button class="cvm-x" aria-label="Close CV">✕</button>
+</div>
+<div class="cvm" id="certm" role="dialog" aria-modal="true" aria-label="Certificate">
+  <div class="cvm-bg"></div>
+  <div class="cvm-pages"><figure class="cvm-box cert"><iframe id="certf" title="Certificate"></iframe></figure></div>
+  <div class="cvm-dl"><a id="certa" href="#" target="_blank" rel="noopener">Open in new tab ↗</a></div>
+  <button class="cvm-x" aria-label="Close certificate">✕</button>
+</div>
+<div class="cvm" id="pjm" role="dialog" aria-modal="true" aria-label="Project preview">
+  <div class="cvm-bg"></div>
+  <div class="cvm-pages"><figure class="cvm-box pjm" id="pjBody"></figure></div>
+  <div class="cvm-dl"><a id="pjGit" href="https://github.com/tidaktauaku17-svg/nlr-project" target="_blank" rel="noopener">Open on GitHub ↗</a></div>
+  <button class="cvm-x" aria-label="Close preview">✕</button>
+</div>
+<div class="cvm" id="vidm" role="dialog" aria-modal="true" aria-label="Videography project">
+  <div class="cvm-bg"></div>
+  <div class="cvm-pages"><figure class="cvm-box vid"><iframe id="vidf" title="Videography project" allow="autoplay; fullscreen" allowfullscreen></iframe></figure></div>
+  <button class="cvm-x" aria-label="Close video">✕</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
