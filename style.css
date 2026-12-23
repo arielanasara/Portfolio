@@ -83,28 +83,6 @@ h1 .it{font-style:italic;font-weight:400;color:var(--acc)}
 .card .more{max-height:0;opacity:0;transition:.5s;margin:0}
 .card.open .more{max-height:200px;opacity:1;margin-top:12px}
 @media(max-width:860px){.acc{flex-direction:column;height:auto}.card{flex:none}.card .more{max-height:200px;opacity:1;margin-top:10px}}
-/* work */
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
-.tabs button{all:unset;cursor:pointer;padding:0 22px;min-height:44px;display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;transition:.3s}
-.tabs button[aria-selected="true"]{background:var(--fg);color:var(--bg)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
-.tile{aspect-ratio:4/5;border-radius:var(--r);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:22px;transition:transform .3s,opacity .5s;transform-style:preserve-3d;will-change:transform}
-.tile.hide{display:none}
-.tile span{position:relative;font:600 1.3rem var(--serif);color:#fff;text-shadow:0 2px 12px #0008}
-.tile::before{content:"";position:absolute;inset:0;transition:transform .8s}
-.tile:hover::before{transform:scale(1.12)}
-.t1::before{display:none}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.tile:hover img{transform:scale(1.1)}
-.t2::before{display:none}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.tile:hover img{transform:scale(1.1)}
-.t3::before{background:linear-gradient(120deg,#0c1a33,#3a5bd6 60%,#9bb7ff);}
-.t3::after{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#fff3;backdrop-filter:blur(6px);display:grid;place-items:center;color:#fff;transition:.3s}
-.t3:hover::after{transform:translate(-50%,-50%) scale(1.2)}
-.t3 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.t3:hover video{transform:scale(1.08)}
-.t3.playing::after{opacity:0;transform:translate(-50%,-50%) scale(.6)}
 /* contact */
 .contact{display:grid;gap:12px}
 .row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;transition:.35s;min-height:64px;background:none;color:inherit;font:inherit;cursor:pointer;width:100%;text-align:left}

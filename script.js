@@ -12,8 +12,6 @@ const C=[["Gadjah Mada Agro Expo","3rd Place","Designed and developed ‘Go-Bloc
 const acc=$("#acc");
 acc.innerHTML=C.map((c,i)=>`<button class="card ${i?"":"open"}" aria-expanded="${!i}" data-pdf="${c[3]}" data-t="${c[0]}"><div><div class="n">0${i+1}</div></div><div><div class="aw">${c[1]}</div><h3>${c[0]}</h3><p class="more">${c[2]}<br><span class="vc">View certificate ↗</span></p></div></button>`).join("");
 $$(".card").forEach(b=>{const o=()=>$$(".card").forEach(x=>{x.classList.toggle("open",x===b);x.setAttribute("aria-expanded",x===b)});b.onclick=()=>b.classList.contains("open")?openCert(b.dataset.pdf,b.dataset.t):o();b.onmouseenter=()=>matchMedia("(hover:hover)").matches&&o()});
-// tabs
-$$(".tabs button").forEach(b=>b.onclick=()=>{$$(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));$$(".tile").forEach(t=>t.classList.toggle("hide",b.dataset.f!=="all"&&t.dataset.c!==b.dataset.f))});
 // copy
 $$("[data-copy]").forEach(b=>b.onclick=async()=>{const s=$("small",b),t=s.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);s.textContent="Copied ✓"}catch(e){s.textContent=b.dataset.copy}setTimeout(()=>s.textContent=t,1800)});
 // reveal, counters, nav highlight
@@ -38,16 +36,7 @@ p.vx*=.99;p.vy*=.99;p.x=(p.x+p.vx+W)%W;p.y=(p.y+p.vy+H)%H;
 g.globalAlpha=.7;g.beginPath();g.ellipse(p.x,p.y,p.r*1.6,p.r,Math.atan2(p.vy,p.vx),0,7);g.fill();
 for(const q of P){const l=Math.hypot(p.x-q.x,p.y-q.y);if(l<110){g.globalAlpha=(1-l/110)*.25;g.beginPath();g.moveTo(p.x,p.y);g.lineTo(q.x,q.y);g.stroke()}}}
 if(!rm||!loop.d){loop.d=1;requestAnimationFrame(loop)}})();
-// videography: Google Drive video in a pop-up
-const VID="https://drive.google.com/file/d/1R_HEkiOWSBrtgjZ_ZLfXjHktC9hjNj_z/view?usp=sharing";
-const vm=$("#vidm"),vf=$("#vidf"),vtile=$("#vidTile");let vfocus;
-const openVid=()=>{vfocus=document.activeElement;vf.src=`https://drive.google.com/file/d/${VID}/preview`;vm.classList.add("open");document.body.style.overflow="hidden";$(".cvm-x",vm).focus()};
-const closeVid=()=>{vm.classList.remove("open");document.body.style.overflow="";setTimeout(()=>vf.src="about:blank",800);vfocus&&vfocus.focus()};
-vtile.addEventListener("click",openVid);
-vtile.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openVid()}});
-$(".cvm-x",vm).onclick=closeVid;
-vm.addEventListener("click",e=>{if(e.target===vm||e.target.classList.contains("cvm-bg"))closeVid()});
-addEventListener("keydown",e=>{if(e.key==="Escape"&&vm.classList.contains("open"))closeVid()});
+
 // CV viewer
 const cvm=$("#cvm"),cvb=$("#cvBtn"),cvx=$(".cvm-x");
 const openCV=()=>{cvm.classList.add("open");document.body.style.overflow="hidden";cvx.focus()};
